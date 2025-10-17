@@ -1,0 +1,97 @@
+/* ... (rest of your CSS) ... */
+
+/* Portfolio Page Styles */
+.portfolio-page {
+    padding: 80px 20px;
+}
+
+.portfolio-page h2 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.portfolio-item {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out;
+}
+
+.portfolio-item:hover {
+    transform: translateY(-5px);
+}
+
+.portfolio-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.portfolio-item-details {
+    padding: 20px;
+    text-align: center;
+}
+
+.portfolio-item-details h3 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.portfolio-item-details p {
+    color: #666;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.portfolio-item-details .button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.portfolio-item-details .button:hover {
+    background-color: #0056b3;
+}
+
+/* Responsive adjustments for Portfolio page */
+@media (max-width: 768px) {
+    .portfolio-page {
+        padding: 60px 20px;
+    }
+
+    .portfolio-page h2 {
+        font-size: 2em;
+        margin-bottom: 20px;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .portfolio-item-details h3 {
+        font-size: 1.5em;
+    }
+
+    .portfolio-item-details p {
+        font-size: 0.95em;
+    }
+}
+
+/* ... (rest of your CSS) ... */

@@ -1,0 +1,229 @@
+/* ... (rest of your CSS) ... */
+
+/* Blog Page Styles */
+.blog-page {
+    padding: 80px 20px;
+    display: grid;
+    grid-template-columns: 1fr 300px; /* Main content and sidebar */
+    gap: 40px;
+}
+
+.blog-page h2 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 30px;
+    text-align: center;
+    grid-column: 1 / -1; /* Span across both columns */
+}
+
+/* Initially hide the typing area */
+#typingArea {
+    width: 100%;
+    min-height: 150px;
+    margin-bottom: 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    display: none; /* Initially hidden */
+}
+
+#publishButton {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    display: none; /* Initially hidden */
+    margin-bottom: 20px;
+}
+
+#publishButton:hover {
+    background-color: #0056b3;
+}
+
+/* Button to reveal the typing area */
+#showTypingArea {
+    padding: 10px 20px;
+    background-color: #f8f9fa;
+    color: #333;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    margin-bottom: 20px;
+    display: block; /* Initially visible */
+}
+
+#showTypingArea:hover {
+    background-color: #e9ecef;
+}
+
+.blog-posts {
+    padding-right: 20px;
+}
+
+.blog-post {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    margin-bottom: 30px;
+    overflow: hidden;
+}
+
+.post-info {
+    padding: 20px;
+}
+
+.post-title a {
+    font-size: 1.8em;
+    color: #333;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.post-title a:hover {
+    color: #007bff;
+}
+
+.post-meta {
+    color: #777;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+}
+
+.post-excerpt {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.pagination a.button,
+.pagination span.page-numbers {
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+.pagination a.button {
+    background-color: #f8f9fa;
+    color: #333;
+    border: 1px solid #ddd;
+    transition: background-color 0.3s ease;
+}
+
+.pagination a.button:hover {
+    background-color: #e9ecef;
+}
+
+.pagination span.page-numbers {
+    color: #555;
+}
+
+.sidebar {
+    padding-left: 20px;
+}
+
+.widget {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.widget h3 {
+    font-size: 1.5em;
+    color: #333;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+.widget input[type="text"] {
+    width: calc(100% - 30px);
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+.widget button[type="submit"] {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.widget button[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+.widget ul {
+    list-style: none;
+    padding: 0;
+}
+
+.widget ul li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.widget ul li:last-child {
+    border-bottom: none;
+}
+
+.widget ul li a {
+    color: #555;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.widget ul li a:hover {
+    color: #007bff;
+}
+
+/* Responsive adjustments for Blog page */
+@media (max-width: 768px) {
+    .blog-page {
+        grid-template-columns: 1fr; /* Stack main content and sidebar */
+        padding: 60px 20px;
+    }
+
+    .blog-posts {
+        padding-right: 0;
+    }
+
+    .sidebar {
+        padding-left: 0;
+        margin-top: 40px;
+    }
+
+    .blog-page h2 {
+        font-size: 2em;
+        margin-bottom: 20px;
+    }
+
+    .post-title a {
+        font-size: 1.5em;
+    }
+
+    .widget h3 {
+        font-size: 1.3em;
+    }
+}
+
+/* ... (rest of your CSS) ... */

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me - Abdullah Raji Portfolio</title>
+    <link rel="stylesheet" href="contact.css">
+    <script src="https://kit.fontawesome.com/17f4581a15.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <div class="logo">
+              
+                <a href="index.html" class="desktop-link">Abdullah Raji</a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i><span class="desktop-link-item">Home</span></a></li>
+                    <li><a href="about.html"><i class="fas fa-circle-user"></i><span class="desktop-link-item">About Me</span></a></li>
+                    <li><a href="portfolio.html"><i class="fas fa-briefcase"></i><span class="desktop-link-item">Portfolio</span></a></li>
+                    <li><a href="skills.html"><i class="fas fa-tools"></i><span class="desktop-link-item">Skills</span></a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i><span class="desktop-link-item">Contact</span></a></li>
+                    <li><a href="blog.html"><i class="fas fa-blog"></i><span class="desktop-link-item">Blog</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="section contact-page">
+            <h2>Contact Me</h2>
+            <p class="contact-intro">Feel free to reach out with any questions, collaboration ideas, or just to connect!</p>
+
+            <div class="contact-details">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:abdullahraji93@gmail.com">abdullahraji93@gmail.com</a></p>
+                    <p><i class="fas fa-phone"></i> <a href="tel:+2348147077855">+234 814 707 7855</a></p>
+                    <p><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/abdullah-raji-2173b1350/" target="_blank">LinkedIn Profile</a></p>
+                    <p><i class="fab fa-facebook"></i> <a href="https://www.facebook.com/rajiabolanle.abolanle/" target="_blank">Facebook Profile</a></p>
+                    <p><i class="fab fa-github"></i> <a href="https://github.com/Abdullah-git93" target="_blank">GitHub Profile</a></p>
+                    <p><i class="fas fa-map-marker-alt"></i> Lagos, Nigeria</p>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <h3>Send Me a Message</h3>
+                    <form class="contact-form">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <input type="text" placeholder="Subject (Optional)">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="button">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div id="loading-overlay">
+        <div class="loader">
+            <div class="inner one"></div>
+            <div class="inner two"></div>
+            <div class="inner three"></div>
+        </div>
+    </div>
+    
+    <style>
+        #loading-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(255, 255, 255, 0.8); /* Lighter, semi-transparent white */
+            display: none; /* Hidden by default */
+            justify-content: center;
+            align-items: center;
+            z-index: 9999; /* Ensure it's on top */
+        }
+    
+        .loader {
+            width: 60px;
+            height: 60px;
+            display: flex;
+            justify-content: space-around;
+        }
+    
+        .inner {
+            width: 16px;
+            height: 16px;
+            background-color: #007bff; /* Your primary color */
+            border-radius: 50%;
+            animation: pulse 1.5s ease-in-out infinite;
+        }
+    
+        .loader .two {
+            animation-delay: 0.5s;
+        }
+    
+        .loader .three {
+            animation-delay: 1s;
+        }
+    
+        @keyframes pulse {
+            0% { transform: scale(0); opacity: 0.3; }
+            50% { transform: scale(1); opacity: 1; }
+            100% { transform: scale(0); opacity: 0.3; }
+        }
+    </style>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Abdullah Raji. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/abdullah-raji-2173b1350/"><i class="fab fa-linkedin"></i></a>
+                <a href="https://x.com/RajiAbdullahi18"><i class="fab fa-twitter"></i></a>
+                <a href="https://github.com/Abdullah-git93"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+    const navLinks = document.querySelectorAll('nav a'); // Adjust selector if needed
+
+    navLinks.forEach(link => {
+        link.addEventListener('click', function(event) {
+            event.preventDefault(); // Prevent default link behavior
+            const targetURL = this.getAttribute('href');
+
+            // Show the loading overlay
+            document.getElementById('loading-overlay').style.display = 'flex';
+
+            // Simulate a slightly longer delay for demonstration
+            setTimeout(() => {
+                window.location.href = targetURL; // Navigate
+            }, 800); // Increased delay (adjust as needed)
+        });
+    });
+});
+    </script>
+
+</body>
+</html>

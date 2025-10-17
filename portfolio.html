@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Abdullah Raji Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/17f4581a15.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <i class="fas fa-code" style="display: none;"></i>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i><span class="desktop-link-item">Home</span></a></li>
+                    <li><a href="about.html"><i class="fas fa-circle-user"></i><span class="desktop-link-item">About Me</span></a></li>
+                    <li><a href="portfolio.html" class="active"><i class="fas fa-briefcase"></i><span class="desktop-link-item">Portfolio</span></a></li>
+                    <li><a href="skills.html"><i class="fas fa-tools"></i><span class="desktop-link-item">Skills</span></a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i><span class="desktop-link-item">Contact</span></a></li>
+                    <li><a href="blog.html"><i class="fas fa-blog"></i><span class="desktop-link-item">Blog</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="section portfolio-page">
+            <h2>My Portfolio</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img src="project.png" alt="Nigeria Decides 2023">
+                    <div class="portfolio-item-details">
+                        <h3>Nigeria Decides 2023</h3>
+                        <p>A web platform developed to provide users with a clear and accessible way to track the results of the Nigerian general elections in 2023.</p>
+                        <a href="https://nigeriadecides2023.netlify.app/" class="button">View Project</a>
+                        
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="projects.png" alt="Sats in Africa">
+                    <div class="portfolio-item-details">
+                        <h3>Sats in Africa</h3>
+                        <p>A collaborative effort with <a href="https://www.prudenceayivi.com/" style="color: #007bff; text-decoration: none;" style="text-decoration: none;">Prudence Ayivi</a>, this website provides comprehensive information and data on active and inactive satellites across the African continent.</p>
+                        <a href="https://satsinafrica.vercel.app/#chart-section" class="button">View Project</a>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="spotify.png" alt="Spotify Landing Page">
+                    <div class="portfolio-item-details">
+                        <h3>Spotify Landing Page</h3>
+                        <p>A conceptual landing page design for Spotify, focusing on a modern and engaging user experience to attract new subscribers.</p>
+                        <a href="#" class="button">Still in Progress</a>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+        <section class="section certificates">
+            <div class="container">
+                <h2>My Certificates</h2>
+                <div class="certificates-grid">
+                    <div class="certificate-item">
+                        <img src="nasa.jpg" alt="Certificate 1">
+                        <div class="certificate-item-details">
+                            <h3>IASC</h3>
+                            <p>Issued by: NASA</p>
+                            <p>Date Issued: May-28-2021</p>
+                            <a href="#" class="button">View Certificate</a>
+                        </div>
+                    </div>
+
+                    <div class="certificate-item">
+                        <img src="devtown.png" alt="Certificate 1">
+                        <div class="certificate-item-details">
+                            <h3>DEVTOWN</h3>
+                            <p>Issued by: Devtown</p>
+                            <p>Date Issued: March-28-2023</p>
+                            <a href="#" class="button">View Certificate</a>
+                        </div>
+                    </div>
+
+                    <div class="certificate-item">
+                        <img src="apt.jpg" alt="Certificate 1">
+                        <div class="certificate-item-details">
+                            <h3>APTLEARN</h3>
+                            <p>Issued by: APTLEARN</p>
+                            <p>Date Issued: January-5-2025</p>
+                            <a href="#" class="button">View Certificate</a>
+                        </div>
+                    </div>
+                   
+                </div>
+                </div>
+        </section>
+        
+        <style>
+        /* ... (rest of your style.css) ... */
+        
+        /* Certificates Section */
+        .certificates {
+            background-color: #f9f9f9; /* Or any background you prefer */
+        }
+        
+        .certificates h2 {
+            font-size: 2.5em;
+            color: #333;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        .certificates-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+        
+        .certificate-item {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+            transition: transform 0.3s ease-in-out;
+        }
+        
+        .certificate-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .certificate-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-bottom: 1px solid #eee; /* Optional: Separator between image and details */
+        }
+        
+        .certificate-item-details {
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .certificate-item-details h3 {
+            font-size: 1.6em;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        
+        .certificate-item-details p {
+            color: #666;
+            margin-bottom: 10px;
+            font-size: 0.95em;
+        }
+        
+        .certificate-item-details .button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #007bff; /* Your primary button color */
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+            margin-top: 15px;
+        }
+        
+        .certificate-item-details .button:hover {
+            background-color: #0056b3;
+        }
+        
+        /* Optional: Style for the "View All Certificates" button */
+        .certificates .view-all {
+            text-align: center;
+            margin-top: 30px;
+        }
+        
+        /* Responsive adjustments (you might need to tweak these based on your overall layout) */
+        @media (max-width: 768px) {
+            .certificates-grid {
+                grid-template-columns: 1fr; /* Stack items on smaller screens */
+            }
+            .certificate-item-details h3 {
+                font-size: 1.4em;
+            }
+        }
+        </style>
+        
+        <script>
+            // Optional: Add JavaScript for a simple image preview/modal on click
+            document.addEventListener('DOMContentLoaded', () => {
+                const certificateItems = document.querySelectorAll('.certificate-item img');
+                certificateItems.forEach(img => {
+                    img.style.cursor = 'pointer'; // Indicate it's clickable
+                    img.addEventListener('click', function() {
+                        const imageUrl = this.getAttribute('src');
+                        // You can implement a simple modal or open the image in a new tab
+                        window.open(imageUrl, '_blank'); // Opens in a new tab
+                        // Or implement a modal overlay here for a more integrated preview
+                    });
+                });
+            });
+        </script>
+    </div>
+
+    <div id="loading-overlay">
+        <div class="loader">
+            <div class="inner one"></div>
+            <div class="inner two"></div>
+            <div class="inner three"></div>
+        </div>
+    </div>
+    
+    <style>
+        #loading-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(255, 255, 255, 0.8); /* Lighter, semi-transparent white */
+            display: none; /* Hidden by default */
+            justify-content: center;
+            align-items: center;
+            z-index: 9999; /* Ensure it's on top */
+        }
+    
+        .loader {
+            width: 60px;
+            height: 60px;
+            display: flex;
+            justify-content: space-around;
+        }
+    
+        .inner {
+            width: 16px;
+            height: 16px;
+            background-color: #007bff; /* Your primary color */
+            border-radius: 50%;
+            animation: pulse 1.5s ease-in-out infinite;
+        }
+    
+        .loader .two {
+            animation-delay: 0.5s;
+        }
+    
+        .loader .three {
+            animation-delay: 1s;
+        }
+    
+        @keyframes pulse {
+            0% { transform: scale(0); opacity: 0.3; }
+            50% { transform: scale(1); opacity: 1; }
+            100% { transform: scale(0); opacity: 0.3; }
+        }
+    </style>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Abdullah Raji. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/abdullah-raji-2173b1350/"><i class="fab fa-linkedin"></i></a>
+                <a href="https://x.com/RajiAbdullahi18"><i class="fab fa-twitter"></i></a>
+                <a href="https://github.com/Abdullah-git93"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+    const navLinks = document.querySelectorAll('nav a'); // Adjust selector if needed
+
+    navLinks.forEach(link => {
+        link.addEventListener('click', function(event) {
+            event.preventDefault(); // Prevent default link behavior
+            const targetURL = this.getAttribute('href');
+
+            // Show the loading overlay
+            document.getElementById('loading-overlay').style.display = 'flex';
+
+            // Simulate a slightly longer delay for demonstration
+            setTimeout(() => {
+                window.location.href = targetURL; // Navigate
+            }, 800); // Increased delay (adjust as needed)
+        });
+    });
+});
+
+document.addEventListener('DOMContentLoaded', () => {
+    const certificateImages = document.querySelectorAll('.certificate-item img');
+    certificateImages.forEach(img => {
+        img.addEventListener('contextmenu', (e) => {
+            e.preventDefault();
+        });
+    });
+});
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,1361 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Site Header */
+.site-header {
+    background-color: #fff;
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+    position: relative;
+}
+
+.site-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    text-decoration: none;
+    color: #222;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.mobile-logo img {
+    max-height: 30px;
+}
+
+.desktop-link {
+    display: none;
+}
+
+/* Navigation */
+.main-nav {
+    display: none; /* Hidden by default on smaller screens */
+}
+
+.main-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.main-nav ul li {
+    margin: 15px 0;
+}
+
+.main-nav ul li a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    display: block; /* Make the entire link clickable */
+    padding: 10px; /* Add some padding for touch */
+}
+
+.main-nav ul li a:hover {
+    color: #007bff;
+}
+
+.mobile-icon-link {
+    font-size: 1.8em;
+    color: #555;
+    text-decoration: none;
+    display: block;
+    transition: color 0.3s ease;
+}
+
+.mobile-icon-link:hover {
+    color: #007bff;
+}
+
+.desktop-link-item {
+    display: none;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #fff;
+    padding: 80px 20px;
+}
+
+.hero .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.hero-content {
+    flex: 1;
+    padding-right: 30px;
+    margin-bottom: 30px;
+}
+
+.hero-content h1 {
+    font-size: 3em;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.hero-content .name {
+    color: #007bff;
+}
+
+.hero-content .tagline {
+    font-size: 1.2em;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.hero-image {
+    flex: 0 0 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+/* Buttons */
+.button {
+    display: inline-block;
+    background-color: #007bff;
+    color: #fff;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #0056b3;
+}
+
+.secondary-button {
+    background-color: transparent;
+    color: #007bff;
+    border: 1px solid #007bff;
+}
+
+.secondary-button:hover {
+    background-color: #e7f2ff;
+    color: #0056b3;
+}
+
+/* Sections */
+.section {
+    padding: 80px 20px;
+}
+
+.section.bg-light {
+    background-color: #f8f9fa;
+}
+
+.section h2 {
+    font-size: 2.5em;
+    color: #222;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* About Section */
+#about .container p {
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+
+/* Portfolio Section */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.portfolio-item {
+    background-color: #fff;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.portfolio-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.portfolio-item h3 {
+    padding: 15px;
+    margin-bottom: 0;
+    font-size: 1.5em;
+    color: #333;
+}
+
+.portfolio-item p {
+    padding: 0 15px 15px;
+    color: #666;
+}
+
+.view-all {
+    text-align: center;
+}
+
+/* Skills Section */
+.skills-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.skills-list div h3 {
+    font-size: 1.3em;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.skills-list ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.skills-list ul li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.skills-list ul li:last-child {
+    border-bottom: none;
+}
+
+/* Contact Section */
+.contact-form {
+    max-width: 500px;
+    margin: 30px auto 0;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 1em;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+footer .social-links a {
+    display: inline-block;
+    margin-left: 15px;
+}
+
+footer .social-links a:first-child {
+    margin-left: 0;
+}
+
+footer .social-links img {
+    width: 30px;
+    height: 30px;
+    border-radius: 5px;
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+}
+
+footer .social-links img:hover {
+    opacity: 1;
+}
+
+/* Responsive Media Queries */
+@media (max-width: 768px) {
+    .site-header .container {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .main-nav {
+        display: none; /* Hidden by default on mobile */
+        width: 100%;
+        background-color: #f8f9fa;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        z-index: 10;
+    }
+    .main-nav.open {
+        display: block; /* Will be toggled by JavaScript */
+    }
+    .main-nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    .main-nav ul li {
+        margin: 15px 0;
+    }
+    .desktop-link-item {
+        display: none; /* Hide text links on mobile */
+    }
+    .mobile-icon-link {
+        display: block; /* Show icons on mobile */
+        font-size: 1.8em;
+        padding: 10px;
+    }
+    .logo .desktop-link {
+        display: none; /* Hide desktop text logo on mobile */
+    }
+    .logo .mobile-logo {
+        display: block; /* Show mobile image logo (if you have one) */
+    }
+    .hero .container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero-content {
+        padding-right: 0;
+        margin-bottom: 30px;
+    }
+    .hero-image {
+        width: 200px;
+        margin: 0 auto 20px;
+        border-radius: 10%; /* Back to circular for mobile */
+    }
+    .skills-list {
+        grid-template-columns: 1fr;
+    }
+    footer .container {
+        flex-direction: column;
+        align-items: center;
+    }
+    footer .social-links {
+        margin-top: 15px;
+    }
+}
+
+@media (min-width: 769px) {
+    .main-nav {
+        display: block; /* Show text navigation on larger screens */
+    }
+    .main-nav ul {
+        flex-direction: row;
+        justify-content: flex-end;
+    }
+    .main-nav ul li {
+        margin-left: 25px;
+    }
+    .desktop-link-item {
+        display: block; /* Show text links on desktop */
+    }
+    .mobile-icon-link {
+        display: none; /* Hide icons on desktop */
+    }
+    .logo .desktop-link {
+        display: block; /* Show desktop text logo */
+    }
+    .logo .mobile-logo {
+        display: none; /* Hide mobile image logo */
+    }
+    .hero .container {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        text-align: left; /* Align text left on desktop */
+    }
+    .hero-content {
+        padding-right: 50px;
+        margin-bottom: 0;
+    }
+    .hero-image {
+        border-radius: 10px;
+        width: 300px;
+    }
+}
+
+@media (min-width: 992px) {
+    .hero-content {
+        padding-right: 70px;
+    }
+    .hero-image {
+        width: 350px;
+    }
+}
+/* ... (rest of your CSS above the first @media query remains the same) ... */
+
+/* Responsive Media Queries */
+@media (max-width: 768px) {
+    .site-header .container {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 20px; /* Reduced header padding for mobile */
+    }
+    .logo a {
+        font-size: 1.2em; /* Smaller logo text/image on mobile */
+    }
+    .mobile-logo img {
+        max-height: 25px; /* Further adjust mobile logo size */
+    }
+    .main-nav {
+        display: flex; /* Make the navigation visible by default on mobile for now */
+        width: 100%;
+        background-color: #f8f9fa;
+        position: static; /* Remove absolute positioning for now to see the flow */
+        top: auto;
+        left: auto;
+        z-index: auto;
+        padding: 10px 0; /* Add some padding to the nav container */
+    }
+    .main-nav.open {
+        display: flex; /* Keep it flex when open (if you add JS later) */
+    }
+    .main-nav ul {
+        flex-direction: row; /* Display icons horizontally in a row */
+        justify-content: space-around; /* Distribute icons evenly */
+        align-items: center;
+        padding: 0;
+        margin: 0;
+    }
+    .main-nav ul li {
+        margin: 0; /* Remove vertical margin */
+    }
+    .desktop-link-item {
+        display: none; /* Hide text links on mobile */
+    }
+    .mobile-icon-link {
+        display: block;
+        font-size: 2em; /* Larger icons for better touch */
+        color: #555;
+        text-decoration: none;
+        padding: 10px;
+        transition: color 0.3s ease;
+    }
+    .mobile-icon-link:hover {
+        color: #007bff;
+    }
+    .logo .desktop-link {
+        display: none;
+    }
+    .logo .mobile-logo {
+        display: block;
+    }
+    .hero {
+        padding: 60px 20px; /* Adjust hero padding for mobile */
+        text-align: center; /* Center hero content on mobile */
+    }
+    .hero .container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .hero-content {
+        padding-right: 0;
+        margin-bottom: 20px;
+    }
+    .hero-content h1 {
+        font-size: 2.2em; /* Smaller heading on mobile */
+        margin-bottom: 10px;
+    }
+    .hero-content .tagline {
+        font-size: 1em;
+        margin-bottom: 20px;
+    }
+    .hero-image {
+        width: 150px; /* Further adjust mobile image size */
+        margin: 0 auto 20px;
+        border-radius: 50%;
+    }
+    .section {
+        padding: 60px 20px; /* Adjust section padding for mobile */
+    }
+    .section h2 {
+        font-size: 2em; /* Smaller section heading on mobile */
+        margin-bottom: 20px;
+    }
+    .portfolio-grid {
+        grid-template-columns: 1fr; /* Stack portfolio items on mobile */
+        gap: 20px;
+    }
+    .skills-list {
+        grid-template-columns: 1fr; /* Stack skills on mobile */
+        gap: 20px;
+    }
+    .contact-form {
+        margin-top: 20px;
+    }
+    footer {
+        padding: 20px; /* Adjust footer padding for mobile */
+        text-align: center;
+    }
+    footer .container {
+        flex-direction: column;
+        align-items: center;
+    }
+    footer .social-links {
+        margin-top: 10px;
+    }
+}
+
+@media (min-width: 769px) {
+    /* ... (your desktop CSS remains the same) ... */
+}
+@media (max-width: 768px) {
+    .mobile-icon-link {
+        /* ... other styles ... */
+        color: red !important; /* Force red color */
+        font-size: 3em !important; /* Force a large size */
+    }
+}
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Site Header */
+.site-header {
+    background-color: #fff;
+    padding: 10px 20px;
+    border-bottom: 1px solid #eee;
+    position: relative;
+}
+
+.site-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    text-decoration: none;
+    color: #222;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.mobile-logo img {
+    max-height: 30px;
+}
+
+.desktop-link {
+    display: none;
+}
+
+/* Navigation */
+.main-nav {
+    display: flex; /* Make it flex to arrange icons */
+    width: 100%;
+    background-color: #f8f9fa;
+    position: static; /* Remove absolute positioning for now */
+    top: auto;
+    left: auto;
+    z-index: auto;
+    padding: 10px 0;
+}
+
+.main-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: space-around; /* Distribute icons evenly */
+    align-items: center;
+    width: 100%; /* Make the ul take full width */
+}
+
+.main-nav ul li {
+    margin: 0;
+}
+
+.main-nav ul li a {
+    text-decoration: none;
+    color: #555;
+    font-size: 2em; /* Size of the icons */
+    display: flex;
+    flex-direction: column; /* Stack icon and text (for desktop) */
+    align-items: center;
+    padding: 10px;
+    transition: color 0.3s ease;
+}
+
+.main-nav ul li a:hover {
+    color: #007bff;
+}
+
+.desktop-link-item {
+    display: none; /* Hide text on mobile */
+    font-size: 0.8em;
+    margin-top: 5px;
+}
+
+/* Hero Section and other styles remain largely the same */
+.hero {
+    background-color: #fff;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.hero .container {
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-content {
+    padding-right: 0;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    font-size: 2.2em;
+    margin-bottom: 10px;
+}
+
+.hero-content .tagline {
+    font-size: 1em;
+    margin-bottom: 20px;
+}
+
+.hero-image {
+    width: 150px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+}
+
+.section {
+    padding: 60px 20px;
+}
+
+.section h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.portfolio-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.skills-list {
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.contact-form {
+    margin-top: 20px;
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+}
+
+footer .container {
+    flex-direction: column;
+    align-items: center;
+}
+
+footer .social-links {
+    margin-top: 10px;
+}
+
+/* Desktop Styles */
+@media (min-width: 769px) {
+    .site-header {
+        padding: 20px 20px;
+    }
+    .logo a {
+        font-size: 1.8em;
+    }
+    .desktop-link {
+        display: block;
+    }
+    .mobile-logo {
+        display: none;
+    }
+    .main-nav {
+        display: flex;
+        position: static;
+        background-color: transparent;
+        padding: 0;
+        width: auto;
+    }
+    .main-nav ul {
+        flex-direction: row;
+        justify-content: flex-end;
+        width: auto;
+    }
+    .main-nav ul li {
+        margin-left: 25px;
+    }
+    .main-nav ul li a {
+        font-size: 1em;
+        flex-direction: row;
+        align-items: center;
+        padding: 5px 0;
+    }
+    .desktop-link-item {
+        display: inline; /* Show text on desktop */
+        margin-left: 5px;
+    }
+    /* Adjust hero section for desktop */
+    .hero {
+        padding: 80px 20px;
+        text-align: left;
+    }
+    .hero .container {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .hero-content {
+        padding-right: 50px;
+        margin-bottom: 0;
+    }
+    .hero-content h1 {
+        font-size: 3em;
+    }
+    .hero-content .tagline {
+        font-size: 1.2em;
+    }
+    .hero-image {
+        width: 300px;
+        border-radius: 10px;
+    }
+    .section {
+        padding: 80px 20px;
+        text-align: left;
+    }
+    .section h2 {
+        text-align: center;
+    }
+    .portfolio-grid {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+    }
+    .skills-list {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+    }
+    footer {
+        text-align: center;
+        padding: 30px 20px;
+    }
+    footer .container {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+    footer .social-links {
+        margin-top: 0;
+    }
+}
+@media (max-width: 768px) {
+    /* ... other mobile styles ... */
+    .main-nav ul {
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        width: 100%;
+    }
+    .main-nav ul li {
+        margin: 0;
+    }
+    .main-nav ul li a {
+        text-decoration: none;
+        color: #555;
+        font-size: 1.5em; /* Reduced icon size */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+        transition: color 0.3s ease;
+    }
+    .main-nav ul li a:hover {
+        color: #007bff;
+    }
+    .desktop-link-item {
+        display: none;
+        font-size: 0.8em;
+        margin-top: 5px;
+    }
+    /* ... other mobile styles ... */
+}
+
+/* ... (rest of your CSS) ... */
+
+/* Responsive Media Queries */
+@media (max-width: 768px) {
+    /* ... other mobile styles ... */
+
+    .hero-image {
+        width: 270px; /* Keep the circular container size */
+        height: 150px; /* Ensure it's a circle */
+        margin: 80px auto 20px;
+        border-radius: 50%;
+        display: none;
+        overflow: hidden; /* This is key to clip the overflowing image */
+    }
+
+    .hero-image img {
+        width: 100%; /* Make the image try to fill the container */
+        height: 100%; /* Make the image try to fill the container */
+        object-fit: cover; /* Maintain aspect ratio and cover the container */
+    }
+
+    /* ... other mobile styles ... */
+}
+/* Footer */
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+footer .social-links a {
+    color: #fff; /* Original color */
+    font-size: 1.5em;
+    margin: 0 10px;
+    opacity: 0.7; /* Original opacity */
+    transition: opacity 0.3s ease;
+}
+
+footer .social-links a:hover {
+    opacity: 1; /* Original hover effect */
+}
+
+/* ... (rest of your CSS) ... */
+
+/* ... (rest of your CSS) ... */
+
+/* ... (rest of your CSS) ... */
+
+/* Dark Mode Toggle Button */
+#darkModeToggle {
+    position: absolute;
+    top: 15px; /* Adjust vertical position */
+    right: 20px; /* Adjust horizontal position */
+    background: none;
+    color: #333; /* Default icon color */
+    border: none;
+    cursor: pointer;
+    font-size: 1.5em;
+    padding: 5px;
+    z-index: 10; /* Ensure it's above other elements */
+    transition: color 0.3s ease;
+}
+
+#darkModeToggle:hover {
+    color: #007bff; /* Hover color */
+}
+
+/* Dark Mode Styles */
+body.dark-mode {
+    background-color: #1e1e1e;
+    color: #f8f9fa;
+}
+
+body.dark-mode .site-header {
+    background-color: #252525;
+    border-bottom-color: #333;
+}
+
+body.dark-mode .logo a {
+    color: #f8f9fa;
+}
+
+body.dark-mode .main-nav ul li a {
+    color: #ccc;
+}
+
+body.dark-mode .main-nav ul li a:hover {
+    color: #fff;
+}
+
+body.dark-mode .hero {
+    background-color: #252525;
+}
+
+body.dark-mode .hero-content h1,
+body.dark-mode .hero-content .tagline {
+    color: #f8f9fa;
+}
+
+body.dark-mode .section h2 {
+    color: #f8f9fa;
+}
+
+body.dark-mode .portfolio-item {
+    background-color: #252525;
+    box-shadow: 0 2px 5px rgba(255, 255, 255, 0.05);
+}
+
+body.dark-mode .portfolio-item-details h3,
+body.dark-mode .portfolio-item-details p {
+    color: #f8f9fa;
+}
+
+body.dark-mode .skills-list div {
+    background-color: #252525;
+    box-shadow: 0 2px 5px rgba(255, 255, 255, 0.05);
+}
+
+body.dark-mode .skills-list div h3,
+body.dark-mode .skills-list div ul li {
+    color: #f8f9fa;
+    border-bottom-color: #333;
+}
+
+
+
+body.dark-mode .contact-page h2,
+body.dark-mode .contact-intro,
+body.dark-mode .contact-info h3,
+body.dark-mode .contact-info p,
+body.dark-mode .contact-info a {
+    color: #f8f9fa;
+}
+
+body.dark-mode .contact-form input[type="text"],
+body.dark-mode .contact-form input[type="email"],
+body.dark-mode .contact-form textarea {
+    background-color: #333;
+    color: #f8f9fa;
+    border-color: #555;
+}
+
+body.dark-mode .contact-form button.button {
+    color: #222;
+    background-color: #ffc107; /* Keep button color consistent or adjust */
+}
+
+body.dark-mode .contact-form button.button:hover {
+    background-color: #e0a800;
+}
+
+body.dark-mode footer {
+    background-color: #252525;
+    color: #ccc;
+}
+
+/* Adjust icon colors in dark mode if needed */
+body.dark-mode #darkModeToggle {
+    color: #f8f9fa;
+}
+
+body.dark-mode .contact-info i,
+body.dark-mode .contact-info a {
+    color: #00bfff; /* Adjust link/icon color in dark mode for contact */
+}
+
+body.dark-mode footer .social-links a {
+    color: #ccc;
+}
+
+/* Responsive adjustments for dark mode toggle */
+@media (max-width: 768px) {
+    #darkModeToggle {
+        top: 10px; /* Adjust for smaller screens */
+        right: 10px;
+        font-size: 1.3em;
+    }
+}
+
+.tagline i {
+    margin-right: 0.4em; /* Adjust the spacing as needed */
+
+}
+
+/* ... (rest of your CSS) ... */
+
+/* Portfolio Page Styles */
+.portfolio-page {
+    padding: 80px 20px;
+}
+
+.portfolio-page h2 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.portfolio-item {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out;
+}
+
+.portfolio-item:hover {
+    transform: translateY(-5px);
+}
+
+.portfolio-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.portfolio-item-details {
+    padding: 20px;
+    text-align: center;
+}
+
+.portfolio-item-details h3 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.portfolio-item-details p {
+    color: #666;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.portfolio-item-details .button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.portfolio-item-details .button:hover {
+    background-color: #0056b3;
+}
+
+/* Responsive adjustments for Portfolio page */
+@media (max-width: 768px) {
+    .portfolio-page {
+        padding: 60px 20px;
+    }
+
+    .portfolio-page h2 {
+        font-size: 2em;
+        margin-bottom: 20px;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .portfolio-item-details h3 {
+        font-size: 1.5em;
+    }
+
+    .portfolio-item-details p {
+        font-size: 0.95em;
+    }
+}
+
+/* ... (rest of your CSS) ... */
+
+
+/* ... (rest of your CSS) ... */
+
+/* Blog Page Styles */
+.blog-page {
+    padding: 80px 20px;
+    display: grid;
+    grid-template-columns: 1fr 300px; /* Main content and sidebar */
+    gap: 40px;
+}
+
+.blog-page h2 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 30px;
+    text-align: center;
+    grid-column: 1 / -1; /* Span across both columns */
+}
+
+/* Initially hide the typing area */
+#typingArea {
+    width: 100%;
+    min-height: 150px;
+    margin-bottom: 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    display: none; /* Initially hidden */
+}
+
+#publishButton {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    display: none; /* Initially hidden */
+    margin-bottom: 20px;
+}
+
+#publishButton:hover {
+    background-color: #0056b3;
+}
+
+/* Button to reveal the typing area */
+#showTypingArea {
+    padding: 10px 20px;
+    background-color: #f8f9fa;
+    color: #333;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    margin-bottom: 20px;
+    display: block; /* Initially visible */
+}
+
+#showTypingArea:hover {
+    background-color: #e9ecef;
+}
+
+.blog-posts {
+    padding-right: 20px;
+}
+
+.blog-post {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    margin-bottom: 30px;
+    overflow: hidden;
+}
+
+.post-info {
+    padding: 20px;
+}
+
+.post-title a {
+    font-size: 1.8em;
+    color: #333;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.post-title a:hover {
+    color: #007bff;
+}
+
+.post-meta {
+    color: #777;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+}
+
+.post-excerpt {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.pagination a.button,
+.pagination span.page-numbers {
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+.pagination a.button {
+    background-color: #f8f9fa;
+    color: #333;
+    border: 1px solid #ddd;
+    transition: background-color 0.3s ease;
+}
+
+.pagination a.button:hover {
+    background-color: #e9ecef;
+}
+
+.pagination span.page-numbers {
+    color: #555;
+}
+
+.sidebar {
+    padding-left: 20px;
+}
+
+.widget {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.widget h3 {
+    font-size: 1.5em;
+    color: #333;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+.widget input[type="text"] {
+    width: calc(100% - 30px);
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+.widget button[type="submit"] {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.widget button[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+.widget ul {
+    list-style: none;
+    padding: 0;
+}
+
+.widget ul li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.widget ul li:last-child {
+    border-bottom: none;
+}
+
+.widget ul li a {
+    color: #555;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.widget ul li a:hover {
+    color: #007bff;
+}
+
+/* Responsive adjustments for Blog page */
+@media (max-width: 768px) {
+    .blog-page {
+        grid-template-columns: 1fr; /* Stack main content and sidebar */
+        padding: 60px 20px;
+    }
+
+    .blog-posts {
+        padding-right: 0;
+    }
+
+    .sidebar {
+        padding-left: 0;
+        margin-top: 40px;
+    }
+
+    .blog-page h2 {
+        font-size: 2em;
+        margin-bottom: 20px;
+    }
+
+    .post-title a {
+        font-size: 1.5em;
+    }
+
+    .widget h3 {
+        font-size: 1.3em;
+    }
+}
+
+/* ... (rest of your CSS) ... */

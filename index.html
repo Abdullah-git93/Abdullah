@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdullah Raji Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/17f4581a15.js" crossorigin="anonymous"></script>
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="android-chrome-192x192.png">
+<link rel="icon" type="image/png" sizes="16x16" href="android-chrome-512x512.png">
+<link rel="manifest" href="/site.webmanifest">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" class="mobile-logo"><alt="Abdullah Raji Logo"></a>
+                <a href="index.html" class="desktop-link">Abdullah Raji</a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i><span class="desktop-link-item">Home</span></a></li>
+                    <li><a href="about.html"><i class="fas fa-circle-user"></i><span class="desktop-link-item">About Me</span></a></li>
+                    <li><a href="portfolio.html"><i class="fas fa-briefcase"></i><span class="desktop-link-item">Portfolio</span></a></li>
+                    <li><a href="skills.html"><i class="fas fa-tools"></i><span class="desktop-link-item">Skills</span></a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i><span class="desktop-link-item">Contact</span></a></li>
+                    <li><a href="blog.html"><i class="fas fa-blog"></i><span class="desktop-link-item">Blog</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <button id="darkModeToggle" aria-label="Toggle Dark Mode">
+        <i id="darkModeIcon" class="fas fa-moon"></i>
+    </button>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Hi, I'm <span class="name">Abdullah Raji</span></h1>
+                <p class="tagline">
+                    <i class="fas fa-graduation-cap"></i> Engineering Student |
+                    <i class="fas fa-rocket"></i> Space Enthusiast |
+                    <i class="fas fa-share-alt"></i> Social Media Manager
+                </p>
+                <a href="#portfolio" class="button">View My Portfolio</a>
+            </div>
+            <div class="hero-image">
+                <img src="abdullah.png" alt="Abdullah Raji">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>Hi, I'm Abdullah Raji, a highly motivated individual with a strong passion for engineering, particularly its application in space technology and the dynamic world of social media management. I'm driven by the desire to leverage technology for innovative solutions and create impactful digital experiences.</p>
+            
+            <a href="about.html" class="button secondary-button">Learn More</a>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section bg-light">
+        <div class="container">
+            <h2>Portfolio</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img src="project.png" alt="Project 1">
+                    <h3>Nigeria Decides2023</h3>
+                    <p> A web platform developed to provide users with a clear and accessible way to track the results of the Nigerian general elections in 2023. The site aimed to offer up-to-date information and visualizations of the election outcomes.</p>
+                    <a href="https://nigeriadecides2023.netlify.app/" class="button secondary-button">View Project</a>
+                </div>
+                <div class="portfolio-item">
+                    <img src="projects.png" alt="Project 2">
+                    <h3>Sats In Africa</h3>
+                    <p>A collaborative effort with  <a href="https://www.prudenceayivi.com/" style="color: #007bff; text-decoration: none;">Prudence Ayivi</a>, this website provides comprehensive information and data on active and inactive satellites across the African continent.</p>
+                    <a href="https://satsinafrica.vercel.app/#chart-section" class="button secondary-button">View Project</a>
+                </div>
+            </div>
+            <div class="view-all">
+                <a href="portfolio.html" class="button">View All Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-list">
+                <div>
+                    <h3>Engineering Skills</h3>
+                    <ul>
+                        <li>Circuit Design & Analysis</li>
+                        <li>Software Development</li>
+                        <li>Computer-Aided Design (CAD)</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Social Media Management Skills</h3>
+                    <ul>
+                        <li>Content Creation</li>
+                        <li>Social Media Strategy</li>
+                        <li>Community Management</li>
+                        <li>Analytics and Reporting</li>
+                        <br>
+                    </ul>
+                </div>
+            </div>
+            <div class="view-all">
+                <a href="skills.html" class="button secondary-button">More Skills</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section bg-light">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <p>Feel free to reach out for collaborations or just to connect!</p>
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name">
+                <input type="email" placeholder="Your Email">
+                <textarea placeholder="Your Message"></textarea>
+                <button type="submit" class="button">Send Message</button>
+            </form>
+        </div>
+    </section>
+    <div id="loading-overlay">
+        <div class="loader">
+            <div class="inner one"></div>
+            <div class="inner two"></div>
+            <div class="inner three"></div>
+        </div>
+    </div>
+    
+    <style>
+        #loading-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(255, 255, 255, 0.8); /* Lighter, semi-transparent white */
+            display: none; /* Hidden by default */
+            justify-content: center;
+            align-items: center;
+            z-index: 9999; /* Ensure it's on top */
+        }
+    
+        .loader {
+            width: 60px;
+            height: 60px;
+            display: flex;
+            justify-content: space-around;
+        }
+    
+        .inner {
+            width: 16px;
+            height: 16px;
+            background-color: #007bff; /* Your primary color */
+            border-radius: 50%;
+            animation: pulse 1.5s ease-in-out infinite;
+        }
+    
+        .loader .two {
+            animation-delay: 0.5s;
+        }
+    
+        .loader .three {
+            animation-delay: 1s;
+        }
+    
+        @keyframes pulse {
+            0% { transform: scale(0); opacity: 0.3; }
+            50% { transform: scale(1); opacity: 1; }
+            100% { transform: scale(0); opacity: 0.3; }
+        }
+    </style>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Abdullah Raji. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/abdullah-raji-2173b1350/"><i class="fab fa-linkedin"></i></a>
+                <a href="https://x.com/RajiAbdullahi18"><i class="fab fa-twitter"></i></a>
+                <a href="https://github.com/Abdullah-git93"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        /* ... previous CSS ... */
+
+        /* Dark Mode Toggle Button Animation */
+        #darkModeToggle i {
+            transition: transform 0.3s ease-in-out;
+        }
+
+        #darkModeToggle.dark-mode-on i {
+            transform: rotate(360deg);
+        }
+
+        /* ... previous CSS for dark mode ... */
+
+        /* Mobile Dark Mode Toggle Styling (adjust as needed) */
+        @media (max-width: 768px) {
+            #darkModeToggle {
+                top: 10px; /* Adjust vertical position */
+                right: 10px; /* Adjust horizontal position */
+                font-size: 1.3em;
+                display: none;
+            }
+        }
+    </style>
+
+    <script>
+        const darkModeToggle = document.getElementById('darkModeToggle');
+        const darkModeIcon = document.getElementById('darkModeIcon');
+        const body = document.body;
+
+        darkModeToggle.addEventListener('click', () => {
+            body.classList.toggle('dark-mode');
+            darkModeToggle.classList.toggle('dark-mode-on'); // Add a class for animation
+
+            const isDarkMode = body.classList.contains('dark-mode');
+            localStorage.setItem('darkMode', isDarkMode);
+
+            if (isDarkMode) {
+                darkModeIcon.classList.remove('fa-lightbulb'); // Remove lightbulb for dark mode
+                darkModeIcon.classList.add('fas', 'fa-moon');  // Add moon for dark mode
+                darkModeToggle.setAttribute('aria-label', 'Disable Dark Mode');
+            } else {
+                darkModeIcon.classList.remove('fas', 'fa-moon'); // Remove moon for light mode
+                darkModeIcon.classList.add('fas', 'fa-lightbulb');   // Add lightbulb for light mode
+                darkModeToggle.setAttribute('aria-label', 'Enable Dark Mode');
+            }
+        });
+
+        // Check local storage for saved dark mode preference
+        const savedDarkMode = localStorage.getItem('darkMode');
+        if (savedDarkMode === 'true') {
+            body.classList.add('dark-mode');
+            darkModeToggle.classList.add('dark-mode-on'); // Apply animation class on load
+            darkModeIcon.classList.remove('fas', 'fa-lightbulb'); // Ensure moon is shown if dark mode is active
+            darkModeIcon.classList.add('fas', 'fa-moon');
+            darkModeToggle.setAttribute('aria-label', 'Disable Dark Mode');
+        } else {
+            darkModeIcon.classList.remove('fas', 'fa-moon'); // Ensure lightbulb is shown if light mode is active
+            darkModeIcon.classList.add('fas', 'fa-lightbulb');
+        }
+        document.addEventListener('DOMContentLoaded', () => {
+    const navLinks = document.querySelectorAll('nav a'); // Adjust selector if needed
+
+    navLinks.forEach(link => {
+        link.addEventListener('click', function(event) {
+            event.preventDefault(); // Prevent default link behavior
+            const targetURL = this.getAttribute('href');
+
+            // Show the loading overlay
+            document.getElementById('loading-overlay').style.display = 'flex';
+
+            // Simulate a slightly longer delay for demonstration
+            setTimeout(() => {
+                window.location.href = targetURL; // Navigate
+            }, 800); // Increased delay (adjust as needed)
+        });
+    });
+});
+    </script>
+</body>
+</html>

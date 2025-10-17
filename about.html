@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Abdullah Raji Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/17f4581a15.js" crossorigin="anonymous"></script>
+    <style>
+        /* Inline styles for the specific layout, will integrate into style.css */
+        .about-page-container {
+            display: flex;
+            max-width: 1000px; /* Adjust as needed */
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #fff; /* Assuming a white background for the content area */
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Optional shadow */
+        }
+
+        .about-image-sidebar {
+            flex: 0 0 300px; /* Fixed width for the sidebar */
+            margin-right: 30px;
+        }
+
+        .about-image-sidebar img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 5px; /* Optional rounded corners */
+        }
+
+        .about-content-right {
+            flex: 1;
+        }
+
+        .about-content-right h2 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            color: #222;
+        }
+
+        .about-content-right h4 {
+            font-size: 1em;
+            color: #777;
+            margin-bottom: 20px;
+        }
+
+        .about-content-right p {
+            line-height: 1.7;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        .about-social-icons a {
+            display: inline-block;
+            margin-right: 15px;
+            color: #333; /* Adjust icon color */
+            font-size: 1.5em; /* Adjust icon size */
+            text-decoration: none;
+        }
+
+        .about-social-icons a:hover {
+            color: #007bff; /* Example hover color */
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .about-page-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .about-image-sidebar {
+                width: 80%;
+                margin-right: 0;
+                margin-bottom: 30px;
+            }
+
+            .about-content-right {
+                text-align: center;
+            }
+
+            .about-social-icons {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <div class="logo">
+              
+                <a href="index.html" class="desktop-link">Abdullah Raji</a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i><span class="desktop-link-item">Home</span></a></li>
+                    <li><a href="about.html"><i class="fas fa-circle-user"></i><span class="desktop-link-item">About Me</span></a></li>
+                    <li><a href="portfolio.html"><i class="fas fa-briefcase"></i><span class="desktop-link-item">Portfolio</span></a></li>
+                    <li><a href="skills.html"><i class="fas fa-tools"></i><span class="desktop-link-item">Skills</span></a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i><span class="desktop-link-item">Contact</span></a></li>
+                    <li><a href="blog.html"><i class="fas fa-blog"></i><span class="desktop-link-item">Blog</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="section">
+            <div class="about-page-container">
+                <div class="about-image-sidebar">
+                    <img src="abdullah.png" alt="Abdullah Raji">
+                </div>
+                <div class="about-content-right">
+                    <h2>ABOUT ME</h2>
+                    <h4>ABDULLAH RAJI - Engineering Student & Tech Enthusiast</h4>
+                    <p>Hello, I'm Abdullah Raji, a dedicated student at Lagos State University, deeply immersed in the fascinating world of Electronics and Computer Engineering. Driven by a curiosity about how technology shapes our lives, I am actively building a strong foundation in areas like circuit design and software development. I am particularly drawn to the potential of Artificial intelligence and its hardware implementations and am eager to apply my analytical skills to solve complex engineering challenges. My goal is to contribute to innovation in the tech landscape, fueled by a solid understanding of both electronic and computational principles.</p>
+                    
+                    
+            </div>
+        </section>
+    </div>
+
+    <div id="loading-overlay">
+        <div class="loader">
+            <div class="inner one"></div>
+            <div class="inner two"></div>
+            <div class="inner three"></div>
+        </div>
+    </div>
+    
+    <style>
+        #loading-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(255, 255, 255, 0.8); /* Lighter, semi-transparent white */
+            display: none; /* Hidden by default */
+            justify-content: center;
+            align-items: center;
+            z-index: 9999; /* Ensure it's on top */
+        }
+    
+        .loader {
+            width: 60px;
+            height: 60px;
+            display: flex;
+            justify-content: space-around;
+        }
+    
+        .inner {
+            width: 16px;
+            height: 16px;
+            background-color: #007bff; /* Your primary color */
+            border-radius: 50%;
+            animation: pulse 1.5s ease-in-out infinite;
+        }
+    
+        .loader .two {
+            animation-delay: 0.5s;
+        }
+    
+        .loader .three {
+            animation-delay: 1s;
+        }
+    
+        @keyframes pulse {
+            0% { transform: scale(0); opacity: 0.3; }
+            50% { transform: scale(1); opacity: 1; }
+            100% { transform: scale(0); opacity: 0.3; }
+        }
+    </style>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Abdullah Raji. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/abdullah-raji-2173b1350/"><i class="fab fa-linkedin"></i></a>
+                <a href="https://x.com/RajiAbdullahi18"><i class="fab fa-twitter"></i></a>
+                <a href="https://github.com/Abdullah-git93"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+    const navLinks = document.querySelectorAll('nav a'); // Adjust selector if needed
+
+    navLinks.forEach(link => {
+        link.addEventListener('click', function(event) {
+            event.preventDefault(); // Prevent default link behavior
+            const targetURL = this.getAttribute('href');
+
+            // Show the loading overlay
+            document.getElementById('loading-overlay').style.display = 'flex';
+
+            // Simulate a slightly longer delay for demonstration
+            setTimeout(() => {
+                window.location.href = targetURL; // Navigate
+            }, 800); // Increased delay (adjust as needed)
+        });
+    });
+});
+    </script>
+
+</body>
+</html>

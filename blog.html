@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Still in Progress</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .in-progress-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 80vh; /* Adjust as needed */
+            text-align: center;
+        }
+
+        .in-progress-text {
+            font-size: 2em;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        .loading-dots {
+            font-size: 3em;
+            color: #007bff;
+        }
+
+        .loading-dots span {
+            animation: blink 1.5s infinite;
+        }
+
+        .loading-dots span:nth-child(2) {
+            animation-delay: 0.5s;
+        }
+
+        .loading-dots span:nth-child(3) {
+            animation-delay: 1s;
+        }
+
+        @keyframes blink {
+            0% { opacity: 0.2; }
+            50% { opacity: 1; }
+            100% { opacity: 0.2; }
+        }
+    </style>
+</head>
+<body>
+    <div class="in-progress-container">
+        <h2 class="in-progress-text">Our Blog is Still Brewing...</h2>
+        <div class="loading-dots">
+            <span>.</span><span>.</span><span>.</span>
+        </div>
+        <p style="color: #777;">We're working hard to bring you insightful content. Stay tuned!</p>
+        <p><a href="index.html" style="color: #007bff; text-decoration: none;">Go back to the homepage</a></p>
+    </div>
+</body>
+</html>
